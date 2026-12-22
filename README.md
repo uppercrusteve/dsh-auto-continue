@@ -1,3 +1,5 @@
+[![CI](https://github.com/uppercrusteve/dsh-auto-continue/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/uppercrusteve/dsh-auto-continue/actions/workflows/ci.yml)
+
 # 自动继续（Auto continue）
 
 这个本地 DSH 插件只在主对话的 Agent 回合因**错误（`error`）**结束时，等 Agent 回到空闲后把“继续”作为一条普通的用户消息发回原对话，重试这一轮。**一旦得到一轮正常答完（`completed`）的回答，就终止继续**。
@@ -45,6 +47,8 @@ node --test test/auto-continue.test.mjs
 ```
 
 测试只使用 Node 内置的 `node:test` 与伪造的 Host 接口，不需要启动 DSH。已验证环境：Node.js 24（Windows）。
+
+GitHub Actions 的 CI workflow 在 `ubuntu-24.04` 上对 Node 20 / 22 / 24 分别执行 `node --check index.js` 与同一组 11 个单测；不启动 DSH Host，也不访问网络。
 
 ## 许可
 
