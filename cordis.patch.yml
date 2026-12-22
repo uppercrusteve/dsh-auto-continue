@@ -1,0 +1,10 @@
+# Retry once after a turn ends with an error. A completed answer ends the
+# chain; non-error stops do not trigger. Switch per session with
+# /autocontinue on|off|status. Restarting DSH restores enabledByDefault.
+- insert:
+    - id: auto-continue
+      name: '@local/dsh-auto-continue'
+      config:
+        enabledByDefault: true
+        continueText: 继续
+        includeSubagents: false

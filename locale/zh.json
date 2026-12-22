@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "自动继续",
+    "description": "只在主对话的回合因错误（error）结束时，等 Agent 空闲后立刻把“继续”发回同一对话并重试。得到一轮正常答完（completed）的回答后即终止继续；正常完成、受阻（blocked）、取消、token 上限等非错误停止不会触发。自动“继续”以自动触发行显示，不是用户手动输入。输入 /autocontinue off 暂停、/autocontinue on 重新开启、/autocontinue status 查看状态。默认跳过子代理会话；如果重试后再次出错会再次重试，开关状态持续到本次 DSH 进程结束。"
+  }
+}

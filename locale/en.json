@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Auto continue",
+    "description": "Sends 继续 back to the same main conversation only when a turn ended with an error, retrying once the agent is idle. A normally completed answer ends the retry chain; completed, blocked, cancelled, max-tokens and other non-error stops do not trigger it. Automatic continuations appear as automatic turn triggers rather than typed user bubbles. Use /autocontinue off to pause it, /autocontinue on to re-enable, and /autocontinue status to check. Subagent conversations are skipped by default. If a retry also fails, it retries again; the switch lasts until this DSH process restarts."
+  }
+}
